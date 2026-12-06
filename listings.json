@@ -1,34 +1,34 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/research/index.html",
     "items": [
-      "/project/guineo-congolian_biodiversity/index.html",
-      "/project/western_balkans_amphibians/index.html",
-      "/project/geofresh/index.html",
-      "/project/regionalization/index.html",
-      "/project/hydrographr/index.html",
-      "/project/hydrography90m/index.html"
+      "/research/guineo-congolian_biodiversity/index.html",
+      "/research/cuba_biodiversity/index.html",
+      "/research/magdalena_cauca/index.html",
+      "/research/odonata_cuba/index.html",
+      "/research/aquainfra/index.html",
+      "/research/western_balkans_amphibians/index.html",
+      "/research/ssp_landcover/index.html",
+      "/research/geofresh/index.html",
+      "/research/sos_water/index.html",
+      "/research/colombia_conservation/index.html",
+      "/research/regionalization/index.html",
+      "/research/hydrographr/index.html",
+      "/research/epto_database/index.html",
+      "/research/environment90m/index.html",
+      "/research/geomorpho90m/index.html",
+      "/research/hydrography90m/index.html"
     ]
   },
   {
-    "listing": "/project/index.html",
+    "listing": "/index.html",
     "items": [
-      "/project/guineo-congolian_biodiversity/index.html",
-      "/project/cuba_biodiversity/index.html",
-      "/project/magdalena_cauca/index.html",
-      "/project/odonata_cuba/index.html",
-      "/project/aquainfra/index.html",
-      "/project/western_balkans_amphibians/index.html",
-      "/project/ssp_landcover/index.html",
-      "/project/geofresh/index.html",
-      "/project/sos_water/index.html",
-      "/project/colombia_conservation/index.html",
-      "/project/regionalization/index.html",
-      "/project/hydrographr/index.html",
-      "/project/epto_database/index.html",
-      "/project/environment90m/index.html",
-      "/project/geomorpho90m/index.html",
-      "/project/hydrography90m/index.html"
+      "/research/guineo-congolian_biodiversity/index.html",
+      "/research/western_balkans_amphibians/index.html",
+      "/research/geofresh/index.html",
+      "/research/regionalization/index.html",
+      "/research/hydrographr/index.html",
+      "/research/hydrography90m/index.html"
     ]
   }
 ]
