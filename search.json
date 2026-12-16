@@ -490,29 +490,29 @@
     "text": "Research topics\n\n\n\n\n\n\n\n\n\n\nGuineo-Congolian freshwater biodiversity\n\n\nSpatial analysis of the distribution patterns of freshwater macroinvertebrates in the Guinean and Congo Forests of West Africa with a view to also highlighting the occupancy…\n\n\n\nNov 4, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nWestern Balkans amphibian biodiversity facets\n\n\nMapping the complementary amphibian biodiversity facets across the Western Balkans\n\n\n\nOct 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe GeoFRESH online platform\n\n\nOnline freshwater geospatial data processing\n\n\n\nJun 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFreshwater habitat regionalization\n\n\nClustering the world’s freshwater habitats\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe hydrographr R-package\n\n\nScalable hydrographic data processing in R\n\n\n\nJun 5, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\nHydrography90m\n\n\nDelineating a high-resolution global stream network\n\n\n\nMay 27, 2022\n\n\n\n\n\n\nNo matching items\n\nAll research projects →  ·  Publications →"
   },
   {
-    "objectID": "data_code/open-source-gis/index.html",
-    "href": "data_code/open-source-gis/index.html",
+    "objectID": "data-and-code/open-source-gis/index.html",
+    "href": "data-and-code/open-source-gis/index.html",
     "title": "Open-source GIS",
     "section": "",
     "text": "← Data & Code\nHere is a collection of open-source GIS tools, using the Linux command line. The code is maintained at GitHub and includes GDAL/OGR, GRASS, pktools, OpenForis, awk and R.\n\n\n\nOpen-source logos – GIS tools on GitHub\n\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "data_code/igb_workshop/index.html",
-    "href": "data_code/igb_workshop/index.html",
+    "objectID": "data-and-code/igb_workshop/index.html",
+    "href": "data-and-code/igb_workshop/index.html",
     "title": "IGB workshop",
     "section": "",
     "text": "← Data & Code\n\n\n\n\n\n\nNoteThis tutorial is available at jupyterhub:\n\n\n\nhttps://livingdata.igb-berlin.de/workshop/hub\n\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "data_code/freshwater-variables/index.html",
-    "href": "data_code/freshwater-variables/index.html",
+    "objectID": "data-and-code/freshwater-variables/index.html",
+    "href": "data-and-code/freshwater-variables/index.html",
     "title": "Freshwater variables",
     "section": "",
     "text": "← Data & Code\n\n\n\n\n\n\nNoteThis tutorial is being migrated\n\n\n\nThe full tutorial will be available here soon.\n\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "data_code/bayesian-species-distribution-models/index.html",
-    "href": "data_code/bayesian-species-distribution-models/index.html",
+    "objectID": "data-and-code/bayesian-species-distribution-models/index.html",
+    "href": "data-and-code/bayesian-species-distribution-models/index.html",
     "title": "Species distribution models",
     "section": "",
     "text": "← Data & Code\n\n\n\n\n\n\nNoteThis tutorial is being migrated\n\n\n\nThe full tutorial will be available here soon.\n\n\n\n\n\n\n Back to top"
@@ -532,36 +532,36 @@
     "text": "Please get in touch if you are interested in collaborating with us.\n\nCollaborateProjects, methods, dataWe seek possible collaborations regarding interesting projects, novel methods, data, and publications in spatial freshwater biodiversity science and beyond.Contact us →\nJoin the groupMaster, PhD, PostdocAre you interested to work with us? Please drop us a line indicating your research interests & plans and we can discuss how to move things further.Write to us →\nAddressDr. Sami DomischLeibniz Institute of Freshwater Ecology and Inland FisheriesDepartment of Community and Ecosystem EcologyMüggelseedamm 310D-12587 BerlinGermanysami.domisch@igb-berlin.dePhone: +49 (0) 30 64181–820\n\nWe use, beside R, largely open-source (command-line) GIS tools within the Linux environment that facilitate handling and analyzing large datasets (see also some of the tools here). We consider a good understanding, or alternatively, a great motivation to learn such tools & techniques as a prerequisite to join the group.\n\n\n\n Back to top"
   },
   {
-    "objectID": "data_code/extract-variables/index.html",
-    "href": "data_code/extract-variables/index.html",
+    "objectID": "data-and-code/extract-variables/index.html",
+    "href": "data-and-code/extract-variables/index.html",
     "title": "Extract raster values",
     "section": "",
     "text": "← Data & Code\n\n\n\n\n\n\nNoteThis tutorial is being migrated\n\n\n\nThe full tutorial will be available here soon.\n\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "data_code/geofresh/index.html",
-    "href": "data_code/geofresh/index.html",
+    "objectID": "data-and-code/geofresh/index.html",
+    "href": "data-and-code/geofresh/index.html",
     "title": "GeoFRESH",
     "section": "",
     "text": "← Data & Code\n\n\n\n\n\n\nNoteThis tutorial is being migrated\n\n\n\nThe full tutorial will be available here soon.\n\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "data_code/index.html",
-    "href": "data_code/index.html",
+    "objectID": "data-and-code/index.html",
+    "href": "data-and-code/index.html",
     "title": "Data & Code",
     "section": "",
     "text": "Here is a collection of code and tutorials for spatial analyses in freshwater ecosystems, and we will be gradually adding more.\nIf you have any questions or noticed any bugs in the code please drop us a line."
   },
   {
-    "objectID": "data_code/index.html#more-useful-tools-and-websites",
-    "href": "data_code/index.html#more-useful-tools-and-websites",
+    "objectID": "data-and-code/index.html#more-useful-tools-and-websites",
+    "href": "data-and-code/index.html#more-useful-tools-and-websites",
     "title": "Data & Code",
     "section": "More useful tools and websites",
     "text": "More useful tools and websites\n\nGeocomputation with R by Robin Lovelace, Jakub Nowosad, Jannes Muenchow\nSpatial Data Science with R by Robert J. Hijmans\nSpecies distribution modeling in R using the dismo R-package (maintained by Robert J. Hijmans, Steven Phillips, John Leathwick and Jane Elith)\nSpecies’ Distribution Modeling for Conservation Educators and Practitioners by Richard G. Pearson\nSpatial-Ecology providing training in open-source software for geospatial data processing\nSpatial Modeling on Stream Networks (SSN) by Jay Ver Hoef and Erin Peterson\nopenSTARS: the open-source version for preparing the data for the SSN-package by Mira Kattwinkel\n\nLast updated on November 4, 2026"
   },
   {
-    "objectID": "data_code/sil_workshop/index.html",
-    "href": "data_code/sil_workshop/index.html",
+    "objectID": "data-and-code/sil_workshop/index.html",
+    "href": "data-and-code/sil_workshop/index.html",
     "title": "SIL workshop",
     "section": "",
     "text": "← Data & Code\n\n\n\n\n\n\nNoteThis tutorial is being migrated\n\n\n\nThe full tutorial will be available here soon.\n\n\n\n\n\n\n Back to top"
@@ -882,120 +882,120 @@
     "text": "Torres-Cambas, Y., et al. (2026). The Danube Fish Database: documenting species distributions across a major European river basin. Scientific Data, 13, 786.\nTorres-Cambas, Y., Megna, Y. S., Salazar-Salina, J. C., Diez, Y. L., Catalá, A., Trapero-Quintana, A. D., Schröder, B., & Domisch, S. (2023). A database of freshwater macroinvertebrate occurrence records across Cuba. Scientific Data, 10, 169."
   },
   {
-    "objectID": "publication/index.html",
-    "href": "publication/index.html",
+    "objectID": "publications/index.html",
+    "href": "publications/index.html",
     "title": "Publications",
     "section": "",
     "text": "Most publications are available as a pdf. If you do not have access to a specific publication please email us with the reference and we will send you a copy."
   },
   {
-    "objectID": "publication/index.html#section",
-    "href": "publication/index.html#section",
+    "objectID": "publications/index.html#section",
+    "href": "publications/index.html#section",
     "title": "Publications",
     "section": "2026",
     "text": "2026\n\nY. Torres-Cambas, Y.L. Diaz, Y.S. Megna, Juan Carlos Salazar-Salina, S. Domisch (2026). Freshwater biodiversity is not adequately addressed by the current protected areas of the Caribbean biodiversity hotspot. bioRxiv.\nPDF DOI\n\n\nB.M. Kraemer, S. Domisch, J.R. Garcia Marquez, C. Munteanu, S. Shahbazi, S. Sharma, K. Stahl, M.W. Thayne, T. Tomiczek, J.M. Wolf (2026). Reducing the global human footprint on lake water quality near river inlets. in revision.\nPDF\n\n\nS. Domisch, S. Schroer, S. Kimmig, S. Kiefer, R. Arlinghaus, L. De Meester, A.L. Dickerson, N. Eisenhauer, L. Govaert, A. Grigoropoulou, H.-P. Grossart, F. He, S. Hilt, F. Hölker, S.C. Jähnig, G. Kalinkat, S. Kolb, T. Leger, T. Mehner, D. Mietchen, A. Prochnow, N. Scheunemann, T. Stoffers, S. Theuerl, Y. Torres-Cambas, C. Flocco, J. Overmann (2026). The hidden dimensions of biodiversity. in revision.\nPDF\n\n\nX. Deng, S. Domisch, A. Favre, S.C. Jähnig, P. Frandsen, F. He, S. Liu, D.N. Shah, R.D. Tachamo Shah, Q. Cai., S. Pauls (2026). Comparative phylogeography of Himalopsyche (Trichoptera, Rhyacophilidae) in the Tibeto-Himalayan Region: An assessment of the mountain-geobiodiversity hypothesis. in revision.\nMap\n\n\nE. Politti, S. Artuso, E. Calamita, A. Castelletti, K.A. Cetinic, S. Domisch, M. Giuliani, H. Macian-Sorribes, M. Smilovic, J. Ricardo García Márquez, D. Odermatt, M. Pulido-Velazquez, S. Ricart, J.C. Steyaert, S. Tramberend, N. Wanders, W. Xia, T. Kahil (2026). Review and reframing of the operationalisation of the water planetary boundary for river basin planning. Environmental Research Letters 21 (19), 193001.\nPDF DOI Project Map SOS-Water\n\n\nO.N. Petko, K. Miok, V. Bremerich, M.C. Ion, Y. Torres-Cambas, M. Buurman, World of Crayfish® Contributors, S. Domisch, L. Pârvulescu (2026). Network-aware environmental trait database for global freshwater crayfish. Scientific Data.\nPDF DOI Project World of Crayfish\n\n\nY. Torres-Cambas, A. Ambrus, M. Bán, B. Bánó, A. Basooma, V. Bremerich, F. Borgwardt, M. Čarf, I. Cernisencu, G. Cvijanović, I. Czeglédi, S. Domisch, T. Erős, Z. Fehér, V. Füstös, J. Geist, T. Hein, M. Jaćimović, S.C. Jähnig, B. Kiss, M. Kubala, K. Lebar, B. Kostadinova Margaritova, M. Marušić, P. Meulenbroek, S. Dobrev Mihov, A. Mozsár, Z. Müller, C. Nagel, I. Nichersu, D. Nikolić, S. Orlić, J. Pander, P. Pengal, M. Piria, L. Polyák, B. Preiszner, S. Rusjan, M. Sallai, Z. Sallai, O. Sály, A. Samu, B. Sasano, A. Schmidt-Kloiber, A. Sevcsik, M. Smederevac-Lalić, A. Specziár, T. Stoffers, Z. Szalóky, R. Szita, P. Takács, M. Teichert, M. Todorov, B. Tóth, T. Trichkova, D. Valić, Z. Vitál, M. Tschikof (2026). The Danube Fish Database: documenting species distributions across a major European river basin. Scientific Data 13 (1), 786.\nPDF DOI Code Dataset Project\n\n\nM. Zare Shahraki, S. Domisch, S.C Jähnig, P. Fathi, E. Ebrahimi Dorcheh, O. Beyraghdar Kashkooli, A. Esmaeili Ofogh, A. Bruder, T. Mehner (2026). Climate change reshapes freshwater fish distributions in a semi-arid basin of the middle East. Biodiversity and Conservation 35, 5, 143.\nPDF DOI Project\n\n\nJ.C. Steyaert, J.R. Garcia Marquez, S. Domisch, M. Brechbühler, M. F.P. Bierkens, N. Wanders (2026). High resolution projections of shifts in freshwater biodiversity habitats under global climate change. EGU26-19593.\nPDF DOI Project\n\n\nM. Konkol, S. Jirka, S. Domisch, M. Buurman, V. Bremerich, A. Labuce (2026). The Data-to-Knowledge Package-A Framework for publishing reproducible and reusable analysis workflows in Earth System Science. EGU26-9441.\nDOI Project\n\n\nG. Medina‐Madariaga, F. He, S. Domisch, Y. Wang, S.C. Jähnig (2026). Incorporating Biotic Interactions and Dispersal Processes in Modelling Species Distributions of Freshwater Organisms: A Review. Diversity and Distributions 32 (3), e70163.\nPDF DOI Dataset\n\n\nJ.R. Garcia Marquez, A. Grigoropoulou, T. Tomiczek, M. Schürz, V. Bremerich, Y. Torres-Cambas, M. Buurman, K. Bego, G. Amatulli, S. Domisch (2026). Environment90m – globally standardized environmental variables for freshwater science at high spatial resolution. Earth System Science Data 2026, 1541–1559.\nPDF DOI Code Dataset Project\n\n\nT. Tomiczek, J.R. Garcia Marquez, R. Arlinghaus, S. Domisch (2026). The spatial discrepancy between Colombian freshwater fish suitable habitats and existing protected areas. Diversity and Distributions 32 (3), e70168.\nPDF DOI Project\n\n\nM.E. Darre, C. Hanzen, S. Domisch, F.A. Mouchlianitis, M. Ørsted, J. Jokar Arsanjani, V. Hermoso (2026). No ‘au doigt mouillé’: A Framework for Optimizing Barrier Prioritization Under Contrasting Governance and Cost Scenarios. Aquatic Conservation: Marine and Freshwater Ecosystems 36 (3), e70353.\nPDF DOI"
   },
   {
-    "objectID": "publication/index.html#section-1",
-    "href": "publication/index.html#section-1",
+    "objectID": "publications/index.html#section-1",
+    "href": "publications/index.html#section-1",
     "title": "Publications",
     "section": "2025",
     "text": "2025\n\nJ. Sinclair, R. Stubbington, E.A.R. Welti, J. Aroviita, N. Baker, M. Canedo-Arguelles, Z. Zoltán, D. Cunillera-Montcusí, S. Domisch, M. Ferréol, M. Floury, M.A. Forio, P. Goethals, A. González-Ferreras, K.-L. Huttunen, R. Johnson, L. Kuglerová, A. Larranaga, T. Muotka, R. Paavola, P. Paril, J. Rasmussen, R. Schäfer, R. Vannevel, G. Varbiro, M. Wilkes, P. Haase (2025). Current protected areas provide limited benefits for European river biodiversity. Nature Communications 16 (1), 11146.\nPDF DOI Code Dataset Project Map\n\n\nA. Basooma, A. Schmidt‐Kloiber, S. Domisch, Y. Torres‐Cambas, M. Smederevac‐Lalić, V. Bremerich, P. Meulenbroek, M. Tschikof, A. Funk, T. Hein, F. Borgwardt (2025). ‘specleanr’: an R package for automated flagging of environmental outliers in ecological data for modeling workflows. Ecography 2025 (12), e08221.\nPDF DOI Code Dataset Project\n\n\nA. Basooma, F. Borgwardt, S. Domisch, M. Buurman, V. Bremerich, S.S. Recinos Brizuela, M. Tschikof, T. Hein, A. Schmidt-Kloiber (2025). Introducing fwtraits–an r package for obtaining freshwater biodiversity trait information. Basic and Applied Ecology 89, 81-91.\nPDF DOI Code\n\n\nM. Konkol, A. Labuce, S. Domisch, M. Buurman, V. Bremerich (2025). Encouraging reusability of computational research through Data-to-Knowledge Packages - A hydrological use case. Open Research Europe 5, 123.\nPDF DOI Project\n\n\nM.E. Darre, S. Domisch, V. Hermoso, M. Ørsted (2025). Optimizing river restoration: A multi-scenario approach to barrier removal prioritization. Journal of Environmental Management, 389, 126176.\nPDF DOI\n\n\nM. Zare Shahraki, P. Fathi, S. Domisch, A. Bruder, E. Ebrahimi Dorcheh, A. Esmaeili Ofogh, T. Mehner (2025). Evaluating Environmental Predictors of Fish Community Composition in a Semi-Arid River System Using a Model-Based Approach. Ecology of Freshwater Fish, 34, e70013.\nPDF DOI\n\n\nL.L. Iversen, J. Garcia-Marquez, A. Grigoropoulou, M. O’Connor, S. Domisch, L.T. Lancaster (2025). Complex Life Cycles Shape the Functional Biogeography of European Dragonflies. Global Ecology and Biogeography, 34, e70056.\nPDF DOI\n\n\nM. Schürz, J.R. Garcia Marquez, S. Domisch (2025). The Scale-Dependency in Freshwater Habitat Regionalisation Analyses. Ecohydrology, 18, e70018.\nPDF DOI\n\n\nO. Shumilova, A. Sukhodolov, N. Osadcha, A. Oreshchenko, G. Constantinescu, S. Afanasyev, M. Koken, V. Osadchyi, B. Rhoads, K. Tockner, M. Monaghan, B. Schröder, J. Nabyvanets, C. Wolter, O. Lietytska, J. van de Koppel, N. Magas, S.C. Jähnig, V. Lakisova, G. Trokhymenko, M. Venohr, V. Komorin, S. Stepanenko, V. Khilchevskyi, S. Domisch, M. Blettler, P. Gleick, L. De Meester, H.-P. Grossart (2025). Environmental effects of the Kakhovka Dam destruction by warfare in Ukraine. Science, 387, 1181-1186.\nPDF DOI\n\n\nE.O. Akindele, A.M. Adedapo, O.T. Akinpelu, E.D. Kowobari, O.C. Folorunso, I.R. Fagbohun, O.S. Adenola, B.W. Adu, F.O. Arimoro, S.S. Ogbogu, S. Domisch (2025). A spatial inventory of freshwater macroinvertebrate occurrences in the Guineo-Congolian biodiversity hotspot. Scientific Data, 12, 227.\nPDF DOI Dataset Project Map The Conversation\n\n\nM.E. Darre, P. Constantinides, S. Domisch, M. Floury, V. Hermoso, M. Ørsted, S.D. Langhans (2025). Evaluating the readiness for river barrier removal: A scoping review under the EU nature restoration law. Science of The Total Environment, 959, 178180.\nPDF DOI"
   },
   {
-    "objectID": "publication/index.html#section-2",
-    "href": "publication/index.html#section-2",
+    "objectID": "publications/index.html#section-2",
+    "href": "publications/index.html#section-2",
     "title": "Publications",
     "section": "2024",
     "text": "2024\n\nS. Domisch, V. Bremerich, M. Buurman, B. Kaminke, T. Tomiczek, Y. Torres-Cambas, A. Grigoropoulou, J.R. Garcia Marquez, G. Amatulli, H.-P. Grossart, M.O. Gessner, T. Mehner, R. Adrian, L. De Meester (2024). GeoFRESH – an online platform for freshwater geospatial data processing. International Journal of Digital Earth, 2391033.\nDOI Code GeoFRESH\n\n\nT. Vu, J. Kiesel, B. Guse, S. Domisch, N. Fohrer (2024). Disentangling spatio-temporal impacts of multiple environmental factors on the global discharge regime. Earth’s Future, 12, e2023EF004267.\nDOI\n\n\nF. Polazzo, S. Domisch, M. Flörke, A. Rico (2024). A modelling approach to assess climate change impacts on taxonomic and functional diversity of European stream macroinvertebrates: Implications for water quality monitoring. Ecological Indicators, 166, 112404.\nDOI\n\n\nE.A.R. Welti, D.E. Bowler, F. Altermatt, M. Álvarez-Cabria, G. Amatulli, et al., S. Domisch (2024). Time series of freshwater macroinvertebrate abundances and site characteristics of European streams and rivers. Scientific Data, 11, 601.\nPDF DOI Code Dataset\n\n\nH. Snåre, J. García-Girón, S. Alahuhta, A.L. Andrade, L.M. Bini, N. Bonada, L.S. Brasil, M. Callisto, D.M.P. Castro, K. Chen, Z. Csabai, S. Domisch, J.R. García-Marquez, M. Floury, N. Friberg, B. Gill, J.D. Gonzales Trujillo, E. Göthe, P. Haase, N. Hamada, M. Hill, J. Hjort, L. Juen, J. Jupke, A.P. Justino de Farias, Z. Li, R. Ligeiro, M.S. Linares, D.R. Macedo, K. Mathers, A. Mellado Diaz, D. Milosevic, N. Moya, S. Passy, L. Poff, R.J. Rolls, F.O. Roque, S. Sandin, R. Schäfer, A. Scotti, T. Siqueira, R. Tavares Martins, F. Valente-Neto, J. Wang, Xie Z., J. Heino (2024). The relationships between biotic uniqueness and abiotic uniqueness are context dependent across drainage basins worldwide. Landscape Ecology, 39, 86.\nPDF DOI\n\n\nM. Friedrichs-Manthey, S.D. Langhans, F. Borgwardt, T. Hein, H. Kling, P. Stanzel, S.C. Jähnig, S. Domisch (2024). 300 years of past and future changes for native fish species in the upper Danube River Basin– historical flow alterations versus future climate change. Diversity and Distributions, 30, e13808.\nPDF DOI Dataset\n\n\nA. Brunner, J.R. Garcia Marquez, S. Domisch (2024). Downscaling future land cover scenarios for freshwater fish distribution models under climate change. Limnologica, 126139.\nPDF DOI Code Project Map"
   },
   {
-    "objectID": "publication/index.html#section-3",
-    "href": "publication/index.html#section-3",
+    "objectID": "publications/index.html#section-3",
+    "href": "publications/index.html#section-3",
     "title": "Publications",
     "section": "2023",
     "text": "2023\n\nM. Schürz, A. Grigoropoulou, J.R. Garcia Marquez, T. Tomiczek, M. Floury, C. Schürz, G. Amatulli, H.-P. Grossart, S. Domisch (2023). hydrographr: an R package for scalable hydrographic data processing. Methods in Ecology and Evolution, 14, 2953-2963.\nDOI Project R-package Installation SDM workflow Connectivity workflow\n\n\nP. Haase, D.E. Bowler, N.J. Baker, N. Bonada, S. Domisch, J.R.G. Marquez, J. Heino, D. Hering, S.C. Jähnig, A. Schmidt-Kloiber, R. Stubbington, F. Altermatt, M. Álvarez-Cabria, G. Amatulli, D. Angeler, G. Archambaud-Suard, I. Arrate Jorrín, T. Aspin, I. Azpiroz, I. Bañares, J. Barquín Ortiz, C.L. Bodin, L. Bonacina, R. Bottarin, M. Canedo-Arguelles, Z. Csabai, T. Datry, E. de Eyto, A. Dohet, G. Dörflinger, E. Drohan, K.A. Eikland, J. England, T.E. Eriksen, V. Evtimova, M.J. Feio, M. Ferréol, M. Floury, M. Forcellini, M. Eurie Forio, R. Fornaroli, N. Friberg, J.-F. Fruget, G. Georgieva, P. Goethals, M.A.S. Graça, W. Graf, A. House, K.-L. Huttunen, T.C. Jensen, R.K. Johnson, J.I. Jones, J. Kiesel, L. Kuglerová, A. Larranaga, P. Leitner, L. L’Hoste, M.-H. Lizée, A.W. Lorenz, A. Maire, J.A. Manzanos Arnaiz, B.G. McKie, A. Millán, D. Monteith, T. Muotka, J.F. Murphy, D. Ozolins, R. Paavola, P. Paril, F.J. Peñas, F. Pilotto, M. Polášek, J. Jessen Rasmussen, M. Rubio, D. Sánchez-Fernández, L. Sandin, R.B. Schäfer, A. Scotti, L.Q. Shen, A. Skuja, S. Stoll, M. Straka, H. Timm, V.G. Tyufekchieva, I. Tziortzis, Y. Uzunov, G:H. van der Lee, R. Vannevel, E. Varadinova, G. Varbiro, G. Velle, P.F.M. Verdonschot, R.C.M. Verdonschot, Y. Vidinova, P. Wiberg-Larsen, E.A.R. Welti (2023). The recovery of European freshwater biodiversity has come to a halt. Nature, 620, 582–588.\nDOI Nature news & views\n\n\nC. Parmesan, M. D. Morecroft, Y. Trisurat, R. Adrian, G. Z. Anshari, A. Arneth, Q. Gao, P. Gonzalez, R. Harris, J. Price, N. Stevens, G. H. Talukdar, S. E. Strutz, D. D. Ackerly, E. Anderson, P. Boyd, J. Birkmann, V. Bremerich, L. Brotons, P. Buotte, D. Campbell, E. Castellanos, Y. Chen, G. Cissé, S. Cooley, A. Cowie, M. Dhimal, S. Domisch, S. Donner, E. Douwes, L. E. Escobar, M.R. Ferre, A. Flecker, W. Foden, R.V. Gallagher, A. Gaxiola, A. Gemeda, M. Goulding, K. Grey, E. L. Gunn, S. Harrison, J. Hicke, N.J.M. Hilmi, G. B. Jason, D.A. Keith, R. B. Kerr, B. M. Kraemer, S. Langhans, R. Lasco, A. Latimer, R. Lempert, S. E. Lluch-Cota, J. Loisel, B. Mackey, P. Martinetto, R. Matthews, T. McPhearson, M. Mauritzen, G. Midgley, E. Mordecai, F. Moreira, A. Mukherji, I. Myers-Smith, G. Nabuurs, H. Neufeldt, J. Pearce-Higgins, G. Pecl, R. Pedace, A. T. Peterson, D. Piepenburg, J. C. Postigo, J. Pulhin, M. Racault, J. Rocklöv, J. Rogelj, B. Rost, M. Romanello, A. Gallego-Sala, D. Schmidt, D. Schoeman, N. Seddon, J.C. Semenza, M. C. Singer, P. K. Singh, J. Slingsby, P. Smith, R. Sukumar, M. C. Tirado, C. Trisos, M. Turetsky, B. Turner, M. v. Aalst, K. Young (2023). Terrestrial and Freshwater Ecosystems and Their Services. IPCC Sixth Assessment Report.\nPDF DOI IPCC\n\n\nY. Torres-Cambas, Y.S. Megna, J.C. Salazar-Salina, Y.L. Diez, A. Catalá, A.D. Trapero-Quintana, B. Schröder-Esselbach, S. Domisch (2023). A database of freshwater macroinvertebrate occurrence records across Cuba. Scientific Data, 10, 169.\nDOI Project Shiny visualization Data\n\n\nA. Grigoropoulou, S. Ab Hamid, R. Acosta, E.O. Akindele, S.A. Al-Shami, F. Altermatt, G. Amatulli, D.G. Angeler, F.O. Arimoro, J. Aroviita, A. Astorga-Roine, R. Costa Bastos, N. Bonada, N. Buckas, C. Brand, V. Bremerich, A. Bush, Q. Cai., M. Callisto, K. Chen, P. Vilela Cruz, O. Dangles, R. Death, X. Deng, E. Domínguez, D. Dudgeon, T.E. Eriksen, A. Justino Faria, M. João Feio, C. Fernández-Aláez, M. Floury, F. García-Criado, J. García-Girón, W. Graf, M. Gronroos, P. Haase, N. Hamada, F. He, J. Heino, R. Holzenthal, K.-L. Huttunen, D. Jacobsen, S.C. Jähnig, W. Jetz, R.K. Johnson, L. Juen, V. Kalkman, V. Kati, U.N. Keke, R. Koroiva, M. Kuemmerlen, S.D. Langhans, R. Ligeiro, K. Van Looy, A. Maasri, R. Marchant, J.R. Garcia Marquez, R. Tavares Martins, A.S. Melo, L. Metzeling, M.L. Miserendino, S.J. Moe, C. Molineri, T. Muotka, K.-R. Mustonen, H. Mykrä, J.M. Cavalcante do Nascimento, F. Valente-Neto, P.J. Neu, C. Nieto, S.U. Pauls, D.R. Paulson, B. Rios-Touma, M.E. Rodrigues, F. de Oliveira Roque, J. C. Salazar Salina, A. Schmidt-Kloiber, D. Narayan Shah, J.P. Simaika, T. Siqueira, R.D. Tachamo Shah, G. Theischinger, R. Thompson, J.D. Tonkin, Y. Torres-Cambas, C. Townsend, E. Turak, L. Twardochleb, B. Wang, L. Yanygina, C. Zamora-Munoz, S. Domisch (2023). The Global EPTO Database: worldwide occurrences of aquatic insects. Global Ecology and Biogeography.\nDOI Dataset Project Map\n\n\nI. Soto, R.N. Cuthbert, D.A. Ahmed, Antonín Kouba, S. Domisch, J.R.G. Marquez, et al. (2023). Tracking a killer shrimp: Dikerogammarus villosus invasion dynamics across Europe. Diversity and Distributions, 29, 157-172.\nDOI\n\n\nI. Soto, D.A. Ahmed, A. Beidas, F.J. Oficialdegui, E. Tricarico, D.G. Angeler, G. Amatulli, E. Briski, T. Datry, A. Dohet, S. Domisch, J. England, M.J. Feio, M. Forcellini, R.K. Johnson, J.I. Jones, A. Larranaga, L. L’Hoste, J.F. Murphy, R.B. Schäfer, L.Q. Shen, A. Kouba, P.J. Haubrock (2023). Long-term trends in crayfish invasions across European rivers. Science of the Total Environment, 867, 161537.\nDOI"
   },
   {
-    "objectID": "publication/index.html#section-4",
-    "href": "publication/index.html#section-4",
+    "objectID": "publications/index.html#section-4",
+    "href": "publications/index.html#section-4",
     "title": "Publications",
     "section": "2022",
     "text": "2022\n\nG. Amatulli, J.R. Garcia Marquez, T. Sethi, J. Kiesel, A. Grigoropoulou, M. Üblacker, L. Shen, S. Domisch (2022). Hydrography90m: A new high-resolution global hydrographic dataset. Earth System Science Data, 14, 4525–4550.\nPDF DOI Dataset Project Map Video\n\n\nD. Numberger, L. Zoccarato, J. Woodhouse, L. Ganzert, S. Sauer, J.R.G. Marquez, S. Domisch, H.-P. Grossart, A.D. Greenwood (2022). Urbanization promotes specific bacteria in freshwater microbiomes including potential pathogens. Science of the Total Environment, 845, 157321.\nPDF DOI\n\n\nP.J. Haubrock, D.A. Ahmed, R.N. Cuthbert, R. Stubbington, S. Domisch, J.R.G. Marquez, A. Beidas, G. Amatulli, J. Kiesel, L.Q. Shen, I. Soto, D.G. Angeler, N. Bonada, M. Cañedo-Argüelles, Z. Csabai, T. Datry, E. de Eyto, A. Dohet, E. Drohan, J. England, M.J. Feio, M.A.E. Forio, P. Goethals, W. Graf, J. Heino, E.J. Hudgins, S.C. Jähnig, R.K. Johnson, A. Larrañaga, P. Leitner, L. L’Hoste, M.-H. Lizee, A. Maire, J.J. Rasmussen, R.B. Schäfer, A. Schmidt-Kloiber, R. Vannevel, G. Várbíró, P. Wiberg-Larsen, P. Haase (2022). Invasion impacts and dynamics of a European-wide introduced species. Global Change Biology, 28, 15.\nPDF DOI\n\n\nA. Grigoropoulou, A. Schmidt-Kloiber, C. Múrria (2022). Incongruent latitudinal patterns of taxonomic, phylogenetic and functional diversity reveal different drivers of caddisfly community assembly across spatial scales. Global Ecology and Biogeography, 5, 1006-1020.\nPDF DOI\n\n\nA. Maasri, S.C. Jähnig, M. Adamescu, R. Adrian, C. Baigun, D. Baird, A. Batista-Morales, N. Bonada, L. Brown, Cai. Q., J. Campos-Silva, V. Clausnitzer, T. Contreras-MacBeath, S. Cooke, T. Datry, G. Delacamara, K.-D. Dijkstra, V.T. Do, S. Domisch, D. Dudgeon, T. Eros, H. Freitag, J. Freyhof, J. Friedrich, M. Friedrichs-Manthey, J. Geist, M. Gessner, P. Goethals, M. Gollock, C. Gordon, H.-P. Grossart, G. Gulemvuga, P. Gutierrez-Fonseca, P. Haase, D. Hering, H.J. Hahn, C. Hawkins, F. He, J. Heino, V. Hermoso, Z. Hogan, F. Hölker, J. Jeschke, M. Jiang, R. Johnson, G. Kalinkat, B. Karimov, A. Kasangaki, I. Kimirei, B. Kohlmann, M. Kuemmerlen, J. Kuiper, B. Kupilas, S. Langhans, R. Lansdown, F. Leese, L. De Meester, F. Magbanua, S.-i. Matsuzaki, M. Monaghan, L. Mumladze, J. Muzon, P.M. Ndongo, K. Nejstgaard, O. Nikitina, C. Ochs, O.N. Odume, O. Opperman, H. Patricio, S. Pauls, R. Raghavan, A. Ramirez, B. Rashni, V. Ross-Gillespie, M. Samways, R. Schäfer, A. Schmidt-Kloiber, O. Seehausen, D. Narayan Shah, S. Sharma, J. Soininen, N. Sommerwerk, J. Stockwell, F. Suhling, R.D. Tachamo Shah, R. Tharme, J. Thorp, D. Tickner, K. Tockner, J. Tonkin, M. Valle, J. Vitule, M. Volk, D. Wang, C. Wolter, S. Worischka (2022). A global agenda for advancing freshwater biodiversity research. Ecology Letters, 25, 2.\nPDF DOI"
   },
   {
-    "objectID": "publication/index.html#section-5",
-    "href": "publication/index.html#section-5",
+    "objectID": "publications/index.html#section-5",
+    "href": "publications/index.html#section-5",
     "title": "Publications",
     "section": "2021",
     "text": "2021\n\nM. Harper, H.S. Mejbel, D. Longert, R. Abell, J.R. Bennett, S.M. Carlson, W. Darwall, A. Dell., S. Domisch, D. Dudgeon, J. Freyhof, I. Harrison, K.A. Hughes, S.C. Jähnig, J.M. Jeschke, R. Landsown, M. Lintermans, A.J. Lynch, H.M.R. Meredith, S. Molur, J.D. Olden, S. Ormerod, H. Patricio, A.J. Reid, A. Schmidt-Kloiber, M. Thieme, D. Tickner, E. Turak, O.L.F. Weyl, S.J. Cooke (2021). Twenty-five essential research questions to inform the protection and restoration of freshwater biodiversity. Aquatic Conservation: Marine and Freshwater Ecosystems, 31, 9.\nPDF DOI\n\n\nS. Gupta, S.D. Langhans, S. Domisch, F. Fuso-Nerini, A. Felländer, M. Battaglini, M. Tegmark, R. Vinuesa (2021). Assessing whether artificial intelligence is an enabler or an inhibitor of sustainability. Transportation Engineering, 4, 100064.\n\n\nA. Burian, Q. Mauvisseau, M. Bulling, S. Domisch, S. Qian, M. Sweet (2021). Improving the reliability of eDNA data interpretation. Molecular Ecology Resources, 21, 5.\nPDF DOI\n\n\nC.B. van Rees, K.A. Waylen, A. Schmidt-Kloiber, S.J. Thackeray, G. Kalinkat, K. Martens, S. Domisch, A.I. Lillebø, V. Hermoso, H.-P. Grossart, R. Schinegger, K. Decleer, T. Adriaens, L. Denys, I. Jarić, J.H. Janse, M.T. Monaghan, A. De Wever, I. Geijzendorffer, M.C. Adamescu, S.C. Jähnig (2021). Safeguarding freshwater life beyond 2020: Recommendations for the new global biodiversity framework from the European experience. Conservation Letters, 14, 1.\nPDF DOI\n\n\nD.J. MacGuigan, C.W. Hoagstrom, S. Domisch, C.D. Hulsey, T.J. Near (2021). Integrative species delimitation: testing the efficacy of the multispecies coalescent model in the Greenthroat Darter complex (Percidae: Etheostomatinae). Zoologica Scripta, 50, 707-733.\nPDF DOI\n\n\nS.C. Jähnig, V. Baranov, F. Altermatt, P. Cranston, M. Friedrichs-Manthey, J. Geist, F. He, J. Heino, D. Hering, F. Hölker, J. Jourdan, G. Kalinkat, J. Kiesel, F. Leese, A. Maasri, M.T. Monaghan, R.B. Schäfer, K. Tockner, J.D. Tonkin, S. Domisch (2021). Revisiting global trends in freshwater insect biodiversity. WIREs Waters, 2021;8:e1506.\nPDF DOI"
   },
   {
-    "objectID": "publication/index.html#section-6",
-    "href": "publication/index.html#section-6",
+    "objectID": "publications/index.html#section-6",
+    "href": "publications/index.html#section-6",
     "title": "Publications",
     "section": "2020",
     "text": "2020\n\nG. Amatulli, D. McInerney, T. Sethi, P. Strobl, S. Domisch (2020). Geomorpho90m, empirical evaluation and accuracy assessment of global high-resolution geomorphometric layers. Scientific Data, 7, 162.\nPDF DOI Dataset Project Map\n\n\nL.Q. Shen, G. Amatulli, T. Sethi, P. Raymond, S. Domisch (2020). Estimating nitrogen and phosphorus concentrations in streams and rivers, within a machine learning framework. Scientific Data, 7, 161.\nPDF DOI\n\n\nK. Kakouei, S. Domisch, J. Kiesel, J. Kail, S.C. Jähnig (2020). Climate model variability leads to uncertain predictions of the future abundance of stream macroinvertebrates. Scientific Reports, 10, 2520.\nPDF DOI\n\n\nM. Friedrichs-Manthey, S.D. Langhans, T. Hein, F. Borgwardt, H. Kling, S.C. Jähnig, S. Domisch (2020). From topography to hydrology - the modifiable area unit problem impacts freshwater species distribution models. Ecology and Evolution, 10, 2956-2968.\nPDF DOI\n\n\nM. Friedrichs-Manthey, S.D. Langhans, T. Hein, F. Borgwardt, H. Kling, S.C. Jähnig, S. Domisch (2020). Art-Areal-Modellierung für Fischarten im Einzugsgebiet der oberen Donau: Aspekte zur Interpretation der Projektionen. Wasserwirtschaft, 2-3, 38-40.\nPDF Dataset\n\n\nR. Vinuesa, H. Azizpour, I. Leite, M. Balaam, V. Dignum, S. Domisch, A. Felländer, S.D. Langhans, M. Tegmark, F. Fuso-Nerini (2020). The role of artificial intelligence in achieving the Sustainable Development Goals. Nature Communications, 11, 233.\nPDF DOI\n\n\nF. He, N. Wu, X. Dong, T. Tang, S. Domisch, Q. Cai., S.C. Jähnig (2020). Elevation, aspect, and local environment jointly determine diatom and macroinvertebrate diversity in the Hengduan Mountains region. Ecological Indicators, 108, 105618.\nPDF DOI"
   },
   {
-    "objectID": "publication/index.html#section-7",
-    "href": "publication/index.html#section-7",
+    "objectID": "publications/index.html#section-7",
+    "href": "publications/index.html#section-7",
     "title": "Publications",
     "section": "2019",
     "text": "2019\n\nN. Schuwirth, F. Borgwardt, S. Domisch, M. Friedrichs-Manthey, M. Kattwinkel, D. Kneis, M. Kuemmerlen, S.D. Langhans, J. Martinez-Lopez, P. Vermeiren (2019). How to make ecological models useful for environmental management. Ecological Modelling, 411, 108784.\nDOI\n\n\nS.D. Langhans, S. Domisch, S. Balbi, G. Delacamara, V. Hermoso, M. Kuemmerlen, R. Martin, J. Martinez-Lopez, P. Vermeiren, F. Villa, S.C. Jähnig (2019). Combining eight research areas to foster the uptake of ecosystem-based management in fresh waters. Aquatic Conservation: Marine and Freshwater Ecosystems, 29, 7.\nPDF DOI\n\n\nA. Barbosa, B. Martin, V. Hermoso, J. Arevalo-Torres, J. Barbiere, J. Martinez-Lopez, S. Domisch, S.D. Langhans, S. Balbi, F. Villa, G. Delacamara, H. Teixeira, A.J.A. Nogueira, A.I. Lillebo, Y. Gil-Jimenez, H. McDonald, A. Iglesias-Campos (2019). Cost-effective restoration and conservation planning in Green and Blue Infrastructure designs. A case study on the Intercontinental Biosphere Reserve of the Mediterranean: Andalusia (Spain) – Morocco. Science of The Total Environment, 652, 1463-1473.\nPDF DOI\n\n\nS. Domisch, M. Friedrichs, T. Hein, F. Borgwardt, A. Wetzig, S.C. Jähnig, S.D. Langhans (2019). Spatially explicit species distribution models: A missed opportunity in conservation planning? Diversity and Distributions, 25, 758–769.\nPDF DOI Dataset"
   },
   {
-    "objectID": "publication/index.html#section-8",
-    "href": "publication/index.html#section-8",
+    "objectID": "publications/index.html#section-8",
+    "href": "publications/index.html#section-8",
     "title": "Publications",
     "section": "2018",
     "text": "2018\n\nM. Perez Rocha, L.M. Bini, S. Domisch, K.T. Tolonen, J. Jyrkänkallio-Mikkola, J. Soininen, J. Hjort, J. Heino (2018). Local environment and space drive multiple facets of stream macroinvertebrate beta diversity. Journal of Biogeography, 45, 2744-2754.\nPDF DOI\n\n\nG. Amatulli, S. Domisch, J. Kiesel, T. Sethi, D. Yamazaki, P. Raymond (2018). High-resolution stream network delineation using digital elevation models: assessing the spatial accuracy. PeerJ Preprints, 6, e27109v1.\nPDF DOI Project\n\n\nG. Amatulli, S. Domisch, M.-N. Tuanmu, B. Parmentier, A. Ranipeta, K. Malczyk, W. Jetz (2018). A suite of global, cross-scale topographic variables for environmental and biodiversity modeling. Scientific Data, 5, 180040.\nPDF DOI Dataset Project Map\n\n\nK.S. Irving, M. Kuemmerlen, J. Kiesel, K. Kakouei, S. Domisch, S.C. Jähnig (2018). A high-resolution streamflow and hydrological metrics dataset for ecological modeling using a regression model. Scientific Data, 5, 180224.\nPDF DOI Code Dataset\n\n\nK. Kakouei, J. Kiesel, S. Domisch, K.S. Irving, S.C. Jähnig, J. Kail (2018). Projected effects of Climate-change-induced flow alterations on stream macroinvertebrate abundances. Ecology and Evolution, 8, 3393-3409.\nPDF DOI\n\n\nS. Domisch, K. Kakouei, J. Martinez-Lopez, K.J. Bagstad, A. Magrach, S. Balbi, F. Villa, A. Funk, T. Hein, F. Borgwardt, V. Hermoso, S.C. Jähnig, S.D. Langhans (2018). Social equity shapes zone-selection: Balancing aquatic biodiversity conservation and ecosystem services delivery in the transboundary Danube River Basin. Science of the Total Environment, 656, 797-807.\nPDF DOI"
   },
   {
-    "objectID": "publication/index.html#section-9",
-    "href": "publication/index.html#section-9",
+    "objectID": "publications/index.html#section-9",
+    "href": "publications/index.html#section-9",
     "title": "Publications",
     "section": "2017",
     "text": "2017\n\nD.E. Bowler, P. Haase, C. Hof, I. Kröncke, L. Baert, W. Dekoninck, S. Domisch, F. Hendrickx, T. Hickler, H. Neumann, R.B. O’Hara, A.F. Sell, M. Sonnewald, S. Stoll, M. Turkay, R. van Klink, O. Schweiger, R. Vermeulen, K. Böhning-Gaese (2017). Cross-taxa generalities in the relationship between population abundance and ambient temperatures. Proceedings of the Royal Society B, 284, 20170870.\nPDF DOI Dataset\n\n\nS. Domisch, F.T. Portmann, M. Kuemmerlen, R.B. O’Hara, R.K. Johnson, J. Davy-Bowker, T. Baekken, C. Zamora-Munoz, M. Sainz-Bariain, N. Bonada, P. Haase, P. Döll, S.C. Jähnig (2017). Using streamflow observations to estimate the impact of hydrological regimes and anthropogenic water use on European stream macroinvertebrate occurrences. Ecohydrology, 10, e1895.\nPDF DOI\n\n\nD.E. Bowler, C. Hof, P. Haase, I. Kröncke, O. Schweiger, R. Adrian, L. Baert, H.-G. Bauer, T. Blick, R. W. Brooker, W. Dekoninck, S. Domisch, R. Eckmann, F. Hendrickx, T. Hickler, S. Klotz, A. Kraberg, I. Kühn, S. Matesanz, A. Meschede, H. Neumann, R. O’Hara, D. J. Russell, A. F. Sell, M. Sonnewald, S. Stoll, A. Sundermann, O. Tackenberg, M. Türkay, F. Valladares, K. van Herk, R. van Klink, R. Vermeulen, K. Voigtländer, R. Wagner, E. Welk, M. Wiemers, K.H. Wiltshire, K. Böhning-Gaese (2017). Cross-realm assessment of climate change impacts on species’ abundance trends. Nature Ecology & Evolution, 1, 0067.\nPDF DOI\n\n\nS.C. Jähnig, J. Tonkin, M. Gies, S. Domisch, D. Hering, P. Haase (2017). Severity Multipliers as a Methodology to Explore Potential Effects of Climate Change on Stream Bioassessment Programs. Water, 9, 188.\nPDF DOI Code"
   },
   {
-    "objectID": "publication/index.html#section-10",
-    "href": "publication/index.html#section-10",
+    "objectID": "publications/index.html#section-10",
+    "href": "publications/index.html#section-10",
     "title": "Publications",
     "section": "2016",
     "text": "2016\n\nS. Domisch, A.M. Wilson, W. Jetz (2016). Model-based integration of observed and expert-based information for assessing the geographic and environmental distribution of freshwater species. Ecography, 39, 1078-1088.\nPDF DOI Code"
   },
   {
-    "objectID": "publication/index.html#section-11",
-    "href": "publication/index.html#section-11",
+    "objectID": "publications/index.html#section-11",
+    "href": "publications/index.html#section-11",
     "title": "Publications",
     "section": "2015",
     "text": "2015\n\nS. Domisch, G. Amatulli, W. Jetz (2015). Near-global freshwater-specific environmental variables for biodiversity analyses in 1 km resolution. Scientific Data, 2, 150073.\nPDF DOI Code Dataset Project Map\n\n\nS. Domisch, S.C. Jähnig, J.P. Simaika, M. Kuemmerlen, S. Stoll (2015). Application of species distribution models in stream ecosystems: the challenges of spatial and temporal scale, environmental predictors and species occurrence data. Fundamental and Applied Limnology, 186, 45–61.\nPDF DOI\n\n\nM. Kuemmerlen, T. Petzoldt, S. Domisch (2015). Ecological models in freshwater ecosystems. Fundamental and Applied Limnology / Archiv für Hydrobiologie, 186, 1-3.\nPDF DOI"
   },
   {
-    "objectID": "publication/index.html#section-12",
-    "href": "publication/index.html#section-12",
+    "objectID": "publications/index.html#section-12",
+    "href": "publications/index.html#section-12",
     "title": "Publications",
     "section": "2014",
     "text": "2014\n\nD.N. Shah, S. Domisch, S.U. Pauls, P. Haase, S.C. Jähnig (2014). Current and future latitudinal gradients in stream macroinvertebrates richness across North America. Freshwater Science, 33, 1136-1147.\nPDF"
   },
   {
-    "objectID": "publication/index.html#section-13",
-    "href": "publication/index.html#section-13",
+    "objectID": "publications/index.html#section-13",
+    "href": "publications/index.html#section-13",
     "title": "Publications",
     "section": "2013",
     "text": "2013\n\nS. Domisch, M. Kuemmerlen, S.C. Jähnig, P. Haase (2013). Choice of study area and predictors affect habitat suitability projections, but not the performance of species distribution models of stream biota. Ecological Modelling, 257, 1-10.\nPDF DOI\n\n\nS. Domisch, M.B. Araujo, N. Bonada, S.U. Pauls, S.C. Jähnig, P. Haase (2013). Modelling distribution in European stream macroinvertebrates under future climates. Global Change Biology, 19, 3, 752-62.\nPDF DOI\n\n\nJ.P. Simaika, M.J. Samways, J. Kipping, F. Suhling, K.D.B. Dijkstra, V. Clausnitzer, J.P. Boudot, S. Domisch (2013). Continental-scale conservation prioritization of African dragonflies. Biological Conservation, 157, 245-254.\nPDF DOI"
   },
   {
-    "objectID": "publication/index.html#section-14",
-    "href": "publication/index.html#section-14",
+    "objectID": "publications/index.html#section-14",
+    "href": "publications/index.html#section-14",
     "title": "Publications",
     "section": "2012",
     "text": "2012\n\nJ. Sauer, S. Domisch, C. Nowak, P. Haase (2012). Modelling of riverine ecosystems by integrating models: conceptual approach, a case study and research agenda. Journal of Biogeography, 39, 12, 2253-2263.\nPDF DOI\n\n\nM. Kuemmerlen, S. Domisch, B. Schmalz, Q. Cai., N. Fohrer, S.C. Jähnig (2012). Integrierte Modellierung von aquatischen Ökosystemen in China: Arealbestimmung von Makrozoobenthos auf Einzugsgebietsebene - Integrated modelling of aquatic ecosystems in China: Distribution of benthic macroinvertebrates at catchment scale. Hydrologie und Wasserbewirtschaftung, 56, 185-192.\nPDF DOI\n\n\nR.D.T. Shah, D.N. Shah, S. Domisch (2012). Range shifts of a relict Himalayan dragonfly in the Hindu Kush Himalayan region under climate change scenarios. International Journal of Odonatology, 15, 209-222.\nPDF DOI"
   },
   {
-    "objectID": "publication/index.html#section-15",
-    "href": "publication/index.html#section-15",
+    "objectID": "publications/index.html#section-15",
+    "href": "publications/index.html#section-15",
     "title": "Publications",
     "section": "2011",
     "text": "2011\n\nJ. Sauer, S. Domisch, C. Nowak, P. Haase (2011). Low mountain ranges: summit traps for montane freshwater species under climate change. Biodiversity and Conservation, 20, 3133-3146.\nDOI\n\n\nM. Balint, S. Domisch, C.H.M. Engelhardt, P. Haase, S. Lehrian, J. Sauer, K. Theissinger, S.U. Pauls, C. Nowak (2011). Cryptic biodiversity loss linked to global climate change. Nature Climate Change, 1, 313-318.\nDOI\n\n\nS. Domisch, S.C. Jähnig, P. Haase (2011). Climate-change winners and losers: stream macroinvertebrates of a submontane region in Central Europe. Freshwater Biology, 56, 2009-2020.\nPDF DOI"
