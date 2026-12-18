@@ -497,11 +497,11 @@
     "text": "← Data & Code\nHere is a collection of open-source GIS tools, using the Linux command line. The code is maintained at GitHub and includes GDAL/OGR, GRASS, pktools, OpenForis, awk and R.\n\n\n\nOpen-source logos – GIS tools on GitHub\n\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "data-and-code/igb_workshop/index.html",
-    "href": "data-and-code/igb_workshop/index.html",
+    "objectID": "data-and-code/igb-workshop/index.html",
+    "href": "data-and-code/igb-workshop/index.html",
     "title": "IGB workshop",
     "section": "",
-    "text": "← Data & Code\n\n\n\n\n\n\nNoteThis tutorial is available at jupyterhub:\n\n\n\nhttps://livingdata.igb-berlin.de/workshop/hub\n\n\n\n\n\n\n Back to top"
+    "text": "← Data & Code\n\n\n\n\n\n\nNoteThis tutorial is available at jupyterhub:\n\n\n\nhttps://livingdata.igb-berlin.de/workshop/hub\n\n\nWe will add more information soon!\n\n\n\n\n Back to top"
   },
   {
     "objectID": "data-and-code/freshwater-variables/index.html",
@@ -560,8 +560,8 @@
     "text": "More useful tools and websites\n\nGeocomputation with R by Robin Lovelace, Jakub Nowosad, Jannes Muenchow\nSpatial Data Science with R by Robert J. Hijmans\nSpecies distribution modeling in R using the dismo R-package (maintained by Robert J. Hijmans, Steven Phillips, John Leathwick and Jane Elith)\nSpecies’ Distribution Modeling for Conservation Educators and Practitioners by Richard G. Pearson\nSpatial-Ecology providing training in open-source software for geospatial data processing\nSpatial Modeling on Stream Networks (SSN) by Jay Ver Hoef and Erin Peterson\nopenSTARS: the open-source version for preparing the data for the SSN-package by Mira Kattwinkel\n\nLast updated on November 4, 2026"
   },
   {
-    "objectID": "data-and-code/sil_workshop/index.html",
-    "href": "data-and-code/sil_workshop/index.html",
+    "objectID": "data-and-code/sil-workshop/index.html",
+    "href": "data-and-code/sil-workshop/index.html",
     "title": "SIL workshop",
     "section": "",
     "text": "← Data & Code\n\n\n\n\n\n\nNoteThis tutorial is being migrated\n\n\n\nThe full tutorial will be available here soon.\n\n\n\n\n\n\n Back to top"
